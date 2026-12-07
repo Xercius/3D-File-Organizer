@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3D Print File Organizer</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-left">
+      <a href="#/" class="brand" id="brand-link">
+        <span class="brand-icon">🧊</span>
+        <span class="brand-title">3D Print Organizer</span>
+      </a>
+    </div>
+
+    <div class="topbar-search">
+      <input
+        type="search"
+        id="global-search"
+        class="input search-input"
+        placeholder="Search models, tags, notes, or filenames inside folders..."
+        aria-label="Search library"
+      />
+    </div>
+
+    <div class="topbar-actions">
+      <button type="button" class="btn btn-primary" id="add-item-btn">+ Add Folder / File</button>
+      <button type="button" class="btn btn-secondary" id="manage-tags-btn">Manage Tags</button>
+      <button type="button" class="btn btn-secondary" id="settings-btn">Settings</button>
+      <button type="button" class="btn-icon theme-toggle" id="theme-toggle-btn" title="Toggle Light/Dark Theme" aria-label="Toggle theme">☀️</button>
+    </div>
+  </header>
+
+  <main id="app-main" class="app-main"></main>
+
+  <div id="hover-preview" class="hover-preview hidden" aria-hidden="true">
+    <img id="hover-preview-img" src="" alt="" />
+    <div id="hover-preview-title" class="hover-preview-title"></div>
+  </div>
+
+  <div id="modal-host"></div>
+  <div id="toast-host" class="toast-host"></div>
+
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>
